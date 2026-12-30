@@ -52,8 +52,7 @@ An end-to-end **SQL & Power BI** analytics project focused on **Export Performan
 ## 📈 SQL-Connected Power BI Dashboard
 The SQL tables and views feed directly into the Power BI dashboard stored in this repository for real-time KPI tracking and filtering.
 
-*(Uncomment below once you upload a screenshot and match the exact folder/filename)*
-<!-- ![SQL Connected Dashboard](Screenshots/sql_dashboard.png) -->
+<img width="1360" height="734" alt="Export Overview" src="https://github.com/user-attachments/assets/0865a04a-1856-4d33-bcb9-30615d906b03" />
 
 ---
 
