@@ -1,0 +1,501 @@
+Company_ID,Company_Name,Industry,State,Registration_Date,EPCG_License_No,License_Status
+C001,Alpha Exports Pvt Ltd,Textiles,Tamil Nadu,15/03/2021,EPCG0001,Active
+C002,Bright Industries Ltd,Machinery,Maharashtra,22/06/2020,EPCG0002,Active
+C003,Crystal Chemicals Pvt Ltd,Chemicals,Gujarat,10/01/2022,EPCG0003,Active
+C004,Diamond Engineering Ltd,Engineering,Karnataka,18/08/2019,EPCG0004,Active
+C005,Evergreen Garments Pvt Ltd,Textiles,Tamil Nadu,05/11/2021,EPCG0005,Active
+C006,Future Tech Industries,Electronics,Telangana,12/04/2022,EPCG0006,Active
+C007,Global Pharma Ltd,Pharmaceuticals,Maharashtra,20/09/2020,EPCG0007,Active
+C008,Horizon Foods Pvt Ltd,Food Processing,Kerala,14/02/2023,EPCG0008,Active
+C009,Indus Machinery Ltd,Machinery,Gujarat,30/07/2019,EPCG0009,Expired
+C010,Jupiter Exports Pvt Ltd,Textiles,Andhra Pradesh,09/12/2022,EPCG0010,Active
+C011,Keystone Plastics Pvt Ltd,Plastics,Maharashtra,11/05/2020,EPCG0011,Active
+C012,Lotus Leather Works,Leather,Tamil Nadu,19/07/2021,EPCG0012,Active
+C013,Meridian Paper Mills Ltd,Paper,West Bengal,23/03/2019,EPCG0013,Expired
+C014,Nova Medical Equipment,Medical Equipment,Karnataka,17/10/2022,EPCG0014,Active
+C015,Orchid Renewable Energy,Renewable Energy,Rajasthan,08/01/2023,EPCG0015,Active
+C016,Pioneer Ceramics Pvt Ltd,Ceramics,Gujarat,25/06/2020,EPCG0016,Active
+C017,Quantum Auto Components,Automotive,Haryana,14/09/2021,EPCG0017,Active
+C018,Royal Agro Machines,Agricultural Equipment,Punjab,02/02/2022,EPCG0018,Active
+C019,Summit Engineering Works,Engineering,Telangana,16/04/2019,EPCG0019,Expired
+C020,Trident Textiles Ltd,Textiles,Tamil Nadu,28/08/2023,EPCG0020,Active
+C021,Unity Chemical Industries,Chemicals,Maharashtra,13/12/2020,EPCG0021,Active
+C022,Vertex Electronics Pvt Ltd,Electronics,Karnataka,07/03/2021,EPCG0022,Active
+C023,Westfield Food Products,Food Processing,Andhra Pradesh,21/11/2022,EPCG0023,Active
+C024,Zenith Pharma Industries,Pharmaceuticals,Gujarat,10/05/2019,EPCG0024,Expired
+C025,Apex Machinery Pvt Ltd,Machinery,Tamil Nadu,18/02/2024,EPCG0025,Active
+C026,Alpha Engineering Solutions,Engineering,Madhya Pradesh,09/07/2020,EPCG0026,Active
+C027,Bright Textile Mills,Textiles,Maharashtra,15/01/2022,EPCG0027,Active
+C028,Crystal Plastics Ltd,Plastics,Gujarat,26/09/2021,EPCG0028,Active
+C029,Diamond Pharma Pvt Ltd,Pharmaceuticals,Telangana,04/04/2023,EPCG0029,Active
+C030,Evergreen Auto Systems,Automotive,Haryana,12/06/2019,EPCG0030,Expired
+C031,Future Foods Pvt Ltd,Food Processing,Kerala,30/10/2022,EPCG0031,Active
+C032,Global Paper Industries,Paper,West Bengal,17/08/2020,EPCG0032,Active
+C033,Horizon Ceramics Ltd,Ceramics,Gujarat,05/12/2021,EPCG0033,Active
+C034,Indus Renewable Systems,Renewable Energy,Rajasthan,22/03/2023,EPCG0034,Active
+C035,Jupiter Leather Exports,Leather,Tamil Nadu,14/07/2020,EPCG0035,Active
+C036,Keystone Medical Devices,Medical Equipment,Maharashtra,09/09/2022,EPCG0036,Active
+C037,Lotus Engineering Pvt Ltd,Engineering,Karnataka,20/02/2019,EPCG0037,Expired
+C038,Meridian Agro Equipment,Agricultural Equipment,Punjab,11/11/2021,EPCG0038,Active
+C039,Nova Auto Components,Automotive,Haryana,07/05/2022,EPCG0039,Active
+C040,Orchid Chemical Works,Chemicals,Gujarat,16/01/2024,EPCG0040,Active
+C041,Pioneer Electronics Ltd,Electronics,Telangana,28/04/2020,EPCG0041,Active
+C042,Quantum Garments Pvt Ltd,Textiles,Tamil Nadu,03/08/2021,EPCG0042,Active
+C043,Royal Machinery Works,Machinery,Maharashtra,19/12/2019,EPCG0043,Expired
+C044,Summit Pharma Pvt Ltd,Pharmaceuticals,Andhra Pradesh,23/06/2023,EPCG0044,Active
+C045,Trident Plastic Products,Plastics,Gujarat,10/10/2022,EPCG0045,Active
+C046,Unity Food Industries,Food Processing,Kerala,14/03/2020,EPCG0046,Active
+C047,Vertex Paper Products,Paper,West Bengal,25/07/2021,EPCG0047,Active
+C048,Westfield Medical Systems,Medical Equipment,Karnataka,08/02/2023,EPCG0048,Active
+C049,Zenith Engineering Ltd,Engineering,Tamil Nadu,17/05/2019,EPCG0049,Expired
+C050,Apex Renewable Technologies,Renewable Energy,Rajasthan,21/09/2022,EPCG0050,Active
+C051,Alpha Agro Industries,Agricultural Equipment,Punjab,06/01/2021,EPCG0051,Active
+C052,Bright Auto Exports,Automotive,Haryana,18/11/2023,EPCG0052,Active
+C053,Crystal Textile Industries,Textiles,Tamil Nadu,29/04/2020,EPCG0053,Active
+C054,Diamond Chemical Products,Chemicals,Maharashtra,13/08/2022,EPCG0054,Active
+C055,Evergreen Electronics,Electronics,Karnataka,02/12/2021,EPCG0055,Active
+C056,Future Machinery Ltd,Machinery,Gujarat,15/06/2019,EPCG0056,Expired
+C057,Global Leather Exports,Leather,Tamil Nadu,24/03/2023,EPCG0057,Active
+C058,Horizon Pharma Ltd,Pharmaceuticals,Telangana,09/09/2020,EPCG0058,Active
+C059,Indus Food Products,Food Processing,Andhra Pradesh,20/01/2022,EPCG0059,Active
+C060,Jupiter Paper Mills,Paper,West Bengal,12/07/2021,EPCG0060,Active
+C061,Keystone Ceramic Works,Ceramics,Gujarat,04/05/2023,EPCG0061,Active
+C062,Lotus Auto Industries,Automotive,Maharashtra,16/10/2019,EPCG0062,Expired
+C063,Meridian Engineering Ltd,Engineering,Karnataka,27/02/2022,EPCG0063,Active
+C064,Nova Textile Exports,Textiles,Tamil Nadu,08/12/2020,EPCG0064,Active
+C065,Orchid Plastics Pvt Ltd,Plastics,Gujarat,19/04/2021,EPCG0065,Active
+C066,Pioneer Medical Equipment,Medical Equipment,Maharashtra,11/08/2023,EPCG0066,Active
+C067,Quantum Renewable Energy,Renewable Energy,Rajasthan,30/01/2020,EPCG0067,Active
+C068,Royal Agro Systems,Agricultural Equipment,Punjab,05/06/2022,EPCG0068,Active
+C069,Summit Chemical Industries,Chemicals,Telangana,14/11/2019,EPCG0069,Expired
+C070,Trident Machinery Pvt Ltd,Machinery,Tamil Nadu,22/05/2023,EPCG0070,Active
+C071,Unity Electronics Ltd,Electronics,Karnataka,07/10/2021,EPCG0071,Active
+C072,Vertex Pharma Industries,Pharmaceuticals,Maharashtra,18/03/2022,EPCG0072,Active
+C073,Westfield Garments,Textiles,Tamil Nadu,09/07/2020,EPCG0073,Active
+C074,Zenith Food Processing,Food Processing,Kerala,25/12/2022,EPCG0074,Active
+C075,Apex Paper Industries,Paper,West Bengal,03/04/2019,EPCG0075,Expired
+C076,Alpha Ceramic Products,Ceramics,Gujarat,16/09/2023,EPCG0076,Active
+C077,Bright Medical Devices,Medical Equipment,Telangana,12/02/2021,EPCG0077,Active
+C078,Crystal Auto Components,Automotive,Haryana,28/06/2022,EPCG0078,Active
+C079,Diamond Agro Machines,Agricultural Equipment,Punjab,15/01/2020,EPCG0079,Expired
+C080,Evergreen Renewable Power,Renewable Energy,Rajasthan,07/08/2021,EPCG0080,Active
+C081,Future Leather Products,Leather,Tamil Nadu,20/12/2023,EPCG0081,Active
+C082,Global Engineering Works,Engineering,Maharashtra,11/03/2020,EPCG0082,Active
+C083,Horizon Textile Mills,Textiles,Gujarat,26/07/2022,EPCG0083,Active
+C084,Indus Chemical Exports,Chemicals,Telangana,04/01/2021,EPCG0084,Active
+C085,Jupiter Electronics Pvt Ltd,Electronics,Karnataka,17/05/2023,EPCG0085,Active
+C086,Keystone Machinery Ltd,Machinery,Maharashtra,30/09/2019,EPCG0086,Expired
+C087,Lotus Pharma Products,Pharmaceuticals,Andhra Pradesh,14/02/2022,EPCG0087,Active
+C088,Meridian Food Industries,Food Processing,Kerala,08/06/2020,EPCG0088,Active
+C089,Nova Plastic Industries,Plastics,Gujarat,19/11/2021,EPCG0089,Active
+C090,Orchid Paper Products,Paper,West Bengal,23/03/2023,EPCG0090,Active
+C091,Pioneer Auto Systems,Automotive,Haryana,10/08/2020,EPCG0091,Active
+C092,Quantum Engineering Ltd,Engineering,Tamil Nadu,06/12/2022,EPCG0092,Active
+C093,Royal Textile Exports,Textiles,Tamil Nadu,15/04/2019,EPCG0093,Expired
+C094,Summit Renewable Energy,Renewable Energy,Rajasthan,27/09/2021,EPCG0094,Active
+C095,Trident Medical Systems,Medical Equipment,Maharashtra,13/01/2023,EPCG0095,Active
+C096,Unity Agro Equipment,Agricultural Equipment,Punjab,02/07/2020,EPCG0096,Active
+C097,Vertex Chemical Works,Chemicals,Gujarat,21/10/2022,EPCG0097,Active
+C098,Westfield Machinery Ltd,Machinery,Karnataka,09/02/2021,EPCG0098,Active
+C099,Zenith Leather Exports,Leather,Tamil Nadu,18/06/2023,EPCG0099,Active
+C100,Apex Electronics Industries,Electronics,Telangana,24/11/2019,EPCG0100,Expired
+C101,Meridian Global Exports,Textiles,Tamil Nadu,12/02/2020,EPCG0101,Active
+C102,Nova Industrial Machinery,Machinery,Maharashtra,18/05/2021,EPCG0102,Active
+C103,Orchid Chemical Exports,Chemicals,Gujarat,23/09/2019,EPCG0103,Expired
+C104,Pioneer Engineering Systems,Engineering,Karnataka,07/01/2022,EPCG0104,Active
+C105,Quantum Garment Exports,Textiles,Tamil Nadu,14/06/2023,EPCG0105,Active
+C106,Royal Electronic Systems,Electronics,Telangana,29/08/2020,EPCG0106,Active
+C107,Summit Pharmaceutical Ltd,Pharmaceuticals,Maharashtra,11/03/2021,EPCG0107,Active
+C108,Trident Food Industries,Food Processing,Kerala,25/10/2022,EPCG0108,Active
+C109,Unity Machinery Exports,Machinery,Gujarat,16/04/2019,EPCG0109,Expired
+C110,Vertex Textile Industries,Textiles,Andhra Pradesh,08/12/2023,EPCG0110,Active
+C111,Westfield Plastic Works,Plastics,Maharashtra,19/07/2020,EPCG0111,Active
+C112,Zenith Leather Industries,Leather,Tamil Nadu,04/02/2022,EPCG0112,Active
+C113,Apex Paper Exports,Paper,West Bengal,21/11/2019,EPCG0113,Expired
+C114,Alpha Medical Systems,Medical Equipment,Karnataka,15/05/2023,EPCG0114,Active
+C115,Bright Solar Technologies,Renewable Energy,Rajasthan,09/09/2021,EPCG0115,Active
+C116,Crystal Ceramic Industries,Ceramics,Gujarat,17/01/2020,EPCG0116,Active
+C117,Diamond Auto Systems,Automotive,Haryana,28/06/2022,EPCG0117,Active
+C118,Evergreen Agro Machinery,Agricultural Equipment,Punjab,13/10/2021,EPCG0118,Active
+C119,Future Engineering Ltd,Engineering,Telangana,05/03/2019,EPCG0119,Expired
+C120,Global Textile Exports,Textiles,Tamil Nadu,22/08/2023,EPCG0120,Active
+C121,Horizon Chemical Works,Chemicals,Maharashtra,10/12/2020,EPCG0121,Active
+C122,Indus Electronic Products,Electronics,Karnataka,06/04/2022,EPCG0122,Active
+C123,Jupiter Food Exports,Food Processing,Andhra Pradesh,18/09/2021,EPCG0123,Active
+C124,Keystone Pharma Industries,Pharmaceuticals,Gujarat,24/02/2019,EPCG0124,Expired
+C125,Lotus Machinery Works,Machinery,Tamil Nadu,11/07/2024,EPCG0125,Active
+C126,Meridian Engineering Products,Engineering,Madhya Pradesh,20/05/2020,EPCG0126,Active
+C127,Nova Textile Manufacturing,Textiles,Maharashtra,14/01/2023,EPCG0127,Active
+C128,Orchid Polymer Industries,Plastics,Gujarat,27/08/2021,EPCG0128,Active
+C129,Pioneer Pharma Exports,Pharmaceuticals,Telangana,03/06/2023,EPCG0129,Active
+C130,Quantum Automotive Ltd,Automotive,Haryana,19/11/2019,EPCG0130,Expired
+C131,Royal Food Products,Food Processing,Kerala,08/04/2022,EPCG0131,Active
+C132,Summit Paper Industries,Paper,West Bengal,16/12/2020,EPCG0132,Active
+C133,Trident Ceramic Works,Ceramics,Gujarat,07/07/2021,EPCG0133,Active
+C134,Unity Renewable Systems,Renewable Energy,Rajasthan,23/03/2023,EPCG0134,Active
+C135,Vertex Leather Exports,Leather,Tamil Nadu,12/08/2020,EPCG0135,Active
+C136,Westfield Medical Equipment,Medical Equipment,Maharashtra,29/01/2022,EPCG0136,Active
+C137,Zenith Engineering Works,Engineering,Karnataka,05/10/2019,EPCG0137,Expired
+C138,Apex Agricultural Systems,Agricultural Equipment,Punjab,18/06/2021,EPCG0138,Active
+C139,Alpha Auto Components,Automotive,Haryana,09/02/2022,EPCG0139,Active
+C140,Bright Chemical Products,Chemicals,Gujarat,25/09/2023,EPCG0140,Active
+C141,Crystal Electronic Industries,Electronics,Telangana,14/04/2020,EPCG0141,Active
+C142,Diamond Garment Industries,Textiles,Tamil Nadu,30/11/2021,EPCG0142,Active
+C143,Evergreen Machinery Ltd,Machinery,Maharashtra,17/05/2019,EPCG0143,Expired
+C144,Future Pharma Products,Pharmaceuticals,Andhra Pradesh,22/07/2023,EPCG0144,Active
+C145,Global Plastic Exports,Plastics,Gujarat,10/01/2022,EPCG0145,Active
+C146,Horizon Food Processing,Food Processing,Kerala,03/06/2020,EPCG0146,Active
+C147,Indus Paper Manufacturing,Paper,West Bengal,26/10/2021,EPCG0147,Active
+C148,Jupiter Medical Devices,Medical Equipment,Karnataka,15/03/2023,EPCG0148,Active
+C149,Keystone Engineering Ltd,Engineering,Tamil Nadu,08/08/2019,EPCG0149,Expired
+C150,Lotus Renewable Power,Renewable Energy,Rajasthan,19/12/2022,EPCG0150,Active
+C151,Meridian Agro Technologies,Agricultural Equipment,Punjab,04/04/2021,EPCG0151,Active
+C152,Nova Auto Engineering,Automotive,Haryana,16/09/2023,EPCG0152,Active
+C153,Orchid Textile Products,Textiles,Tamil Nadu,21/02/2020,EPCG0153,Active
+C154,Pioneer Chemical Industries,Chemicals,Maharashtra,13/07/2022,EPCG0154,Active
+C155,Quantum Electronic Systems,Electronics,Karnataka,28/12/2021,EPCG0155,Active
+C156,Royal Machinery Exports,Machinery,Gujarat,09/05/2019,EPCG0156,Expired
+C157,Summit Leather Products,Leather,Tamil Nadu,24/08/2023,EPCG0157,Active
+C158,Trident Pharma Industries,Pharmaceuticals,Telangana,11/01/2021,EPCG0158,Active
+C159,Unity Food Exports,Food Processing,Andhra Pradesh,20/06/2022,EPCG0159,Active
+C160,Vertex Paper Mills,Paper,West Bengal,07/03/2020,EPCG0160,Active
+C161,Westfield Ceramic Products,Ceramics,Gujarat,18/10/2023,EPCG0161,Active
+C162,Zenith Automotive Works,Automotive,Maharashtra,02/04/2019,EPCG0162,Expired
+C163,Apex Engineering Systems,Engineering,Karnataka,15/07/2022,EPCG0163,Active
+C164,Alpha Textile Exports,Textiles,Tamil Nadu,23/11/2020,EPCG0164,Active
+C165,Bright Plastic Industries,Plastics,Gujarat,06/02/2021,EPCG0165,Active
+C166,Crystal Medical Products,Medical Equipment,Maharashtra,19/08/2023,EPCG0166,Active
+C167,Diamond Solar Systems,Renewable Energy,Rajasthan,12/12/2019,EPCG0167,Expired
+C168,Evergreen Agricultural Works,Agricultural Equipment,Punjab,25/05/2022,EPCG0168,Active
+C169,Future Chemical Exports,Chemicals,Telangana,08/09/2020,EPCG0169,Active
+C170,Global Machinery Industries,Machinery,Tamil Nadu,17/01/2023,EPCG0170,Active
+C171,Horizon Electronics Ltd,Electronics,Karnataka,29/06/2021,EPCG0171,Active
+C172,Indus Pharma Exports,Pharmaceuticals,Maharashtra,13/02/2022,EPCG0172,Active
+C173,Jupiter Textile Works,Textiles,Tamil Nadu,05/10/2020,EPCG0173,Active
+C174,Keystone Food Products,Food Processing,Kerala,22/04/2023,EPCG0174,Active
+C175,Lotus Paper Exports,Paper,West Bengal,09/08/2019,EPCG0175,Expired
+C176,Meridian Ceramic Works,Ceramics,Gujarat,16/01/2022,EPCG0176,Active
+C177,Nova Medical Technologies,Medical Equipment,Telangana,27/09/2021,EPCG0177,Active
+C178,Orchid Automotive Ltd,Automotive,Haryana,14/03/2023,EPCG0178,Active
+C179,Pioneer Agro Equipment,Agricultural Equipment,Punjab,30/07/2020,EPCG0179,Active
+C180,Quantum Renewable Systems,Renewable Energy,Rajasthan,11/11/2022,EPCG0180,Active
+C181,Royal Chemical Industries,Chemicals,Gujarat,06/05/2021,EPCG0181,Active
+C182,Summit Electronic Products,Electronics,Karnataka,18/12/2019,EPCG0182,Expired
+C183,Trident Engineering Works,Engineering,Maharashtra,24/06/2022,EPCG0183,Active
+C184,Unity Textile Industries,Textiles,Tamil Nadu,02/02/2023,EPCG0184,Active
+C185,Vertex Plastic Products,Plastics,Gujarat,15/09/2020,EPCG0185,Active
+C186,Westfield Pharma Ltd,Pharmaceuticals,Andhra Pradesh,28/04/2022,EPCG0186,Active
+C187,Zenith Food Industries,Food Processing,Kerala,07/10/2021,EPCG0187,Active
+C188,Apex Paper Manufacturing,Paper,West Bengal,19/02/2023,EPCG0188,Active
+C189,Alpha Ceramic Exports,Ceramics,Gujarat,13/06/2019,EPCG0189,Expired
+C190,Bright Medical Systems,Medical Equipment,Maharashtra,26/11/2022,EPCG0190,Active
+C191,Crystal Automotive Products,Automotive,Haryana,08/03/2021,EPCG0191,Active
+C192,Diamond Agro Industries,Agricultural Equipment,Punjab,17/07/2023,EPCG0192,Active
+C193,Evergreen Solar Energy,Renewable Energy,Rajasthan,04/12/2020,EPCG0193,Active
+C194,Future Leather Exports,Leather,Tamil Nadu,21/05/2022,EPCG0194,Active
+C195,Global Engineering Products,Engineering,Karnataka,10/09/2019,EPCG0195,Expired
+C196,Horizon Textile Exports,Textiles,Maharashtra,23/01/2023,EPCG0196,Active
+C197,Indus Plastic Manufacturing,Plastics,Gujarat,12/08/2021,EPCG0197,Active
+C198,Jupiter Chemical Works,Chemicals,Telangana,05/04/2022,EPCG0198,Active
+C199,Keystone Electronic Industries,Electronics,Karnataka,29/10/2023,EPCG0199,Active
+C200,Lotus Machinery Industries,Machinery,Tamil Nadu,16/03/2020,EPCG0200,Active
+C201,Meridian Industrial Exports,Textiles,Tamil Nadu,14/05/2021,EPCG0201,Active
+C202,Nova Machinery Systems,Machinery,Maharashtra,22/08/2020,EPCG0202,Active
+C203,Orchid Chemical Industries,Chemicals,Gujarat,09/02/2022,EPCG0203,Active
+C204,Pioneer Engineering Works,Engineering,Karnataka,17/11/2019,EPCG0204,Expired
+C205,Quantum Textile Products,Textiles,Tamil Nadu,26/03/2023,EPCG0205,Active
+C206,Royal Electronics Ltd,Electronics,Telangana,08/07/2021,EPCG0206,Active
+C207,Summit Pharma Exports,Pharmaceuticals,Maharashtra,19/01/2020,EPCG0207,Active
+C208,Trident Food Products,Food Processing,Kerala,12/10/2022,EPCG0208,Active
+C209,Unity Industrial Machinery,Machinery,Gujarat,05/04/2019,EPCG0209,Expired
+C210,Vertex Garment Exports,Textiles,Andhra Pradesh,23/09/2023,EPCG0210,Active
+C211,Westfield Plastic Industries,Plastics,Maharashtra,11/06/2020,EPCG0211,Active
+C212,Zenith Leather Products,Leather,Tamil Nadu,28/02/2022,EPCG0212,Active
+C213,Apex Paper Industries,Paper,West Bengal,16/12/2019,EPCG0213,Expired
+C214,Alpha Medical Equipment,Medical Equipment,Karnataka,07/05/2023,EPCG0214,Active
+C215,Bright Renewable Systems,Renewable Energy,Rajasthan,21/09/2021,EPCG0215,Active
+C216,Crystal Ceramic Products,Ceramics,Gujarat,13/01/2020,EPCG0216,Active
+C217,Diamond Automotive Ltd,Automotive,Haryana,25/06/2022,EPCG0217,Active
+C218,Evergreen Agro Equipment,Agricultural Equipment,Punjab,04/11/2021,EPCG0218,Active
+C219,Future Engineering Industries,Engineering,Telangana,18/03/2019,EPCG0219,Expired
+C220,Global Textile Mills,Textiles,Tamil Nadu,29/08/2023,EPCG0220,Active
+C221,Horizon Chemical Products,Chemicals,Maharashtra,15/12/2020,EPCG0221,Active
+C222,Indus Electronic Industries,Electronics,Karnataka,03/04/2022,EPCG0222,Active
+C223,Jupiter Food Processing,Food Processing,Andhra Pradesh,20/09/2021,EPCG0223,Active
+C224,Keystone Pharmaceutical Ltd,Pharmaceuticals,Gujarat,10/02/2019,EPCG0224,Expired
+C225,Lotus Machinery Exports,Machinery,Tamil Nadu,24/07/2024,EPCG0225,Active
+C226,Meridian Engineering Ltd,Engineering,Madhya Pradesh,12/05/2020,EPCG0226,Active
+C227,Nova Textile Mills,Textiles,Maharashtra,08/01/2023,EPCG0227,Active
+C228,Orchid Polymer Products,Plastics,Gujarat,19/08/2021,EPCG0228,Active
+C229,Pioneer Pharma Industries,Pharmaceuticals,Telangana,06/06/2023,EPCG0229,Active
+C230,Quantum Auto Industries,Automotive,Haryana,14/11/2019,EPCG0230,Expired
+C231,Royal Food Industries,Food Processing,Kerala,02/04/2022,EPCG0231,Active
+C232,Summit Paper Products,Paper,West Bengal,17/12/2020,EPCG0232,Active
+C233,Trident Ceramic Industries,Ceramics,Gujarat,09/07/2021,EPCG0233,Active
+C234,Unity Solar Technologies,Renewable Energy,Rajasthan,25/03/2023,EPCG0234,Active
+C235,Vertex Leather Industries,Leather,Tamil Nadu,16/08/2020,EPCG0235,Active
+C236,Westfield Medical Devices,Medical Equipment,Maharashtra,30/01/2022,EPCG0236,Active
+C237,Zenith Engineering Products,Engineering,Karnataka,11/10/2019,EPCG0237,Expired
+C238,Apex Agro Technologies,Agricultural Equipment,Punjab,22/06/2021,EPCG0238,Active
+C239,Alpha Automotive Works,Automotive,Haryana,13/02/2022,EPCG0239,Active
+C240,Bright Chemical Exports,Chemicals,Gujarat,28/09/2023,EPCG0240,Active
+C241,Crystal Electronics Ltd,Electronics,Telangana,06/04/2020,EPCG0241,Active
+C242,Diamond Textile Exports,Textiles,Tamil Nadu,19/11/2021,EPCG0242,Active
+C243,Evergreen Machinery Works,Machinery,Maharashtra,08/05/2019,EPCG0243,Expired
+C244,Future Pharma Exports,Pharmaceuticals,Andhra Pradesh,21/07/2023,EPCG0244,Active
+C245,Global Plastic Products,Plastics,Gujarat,12/01/2022,EPCG0245,Active
+C246,Horizon Food Industries,Food Processing,Kerala,05/06/2020,EPCG0246,Active
+C247,Indus Paper Exports,Paper,West Bengal,23/10/2021,EPCG0247,Active
+C248,Jupiter Medical Equipment,Medical Equipment,Karnataka,14/03/2023,EPCG0248,Active
+C249,Keystone Engineering Systems,Engineering,Tamil Nadu,09/08/2019,EPCG0249,Expired
+C250,Lotus Renewable Energy,Renewable Energy,Rajasthan,20/12/2022,EPCG0250,Active
+C251,Meridian Agricultural Works,Agricultural Equipment,Punjab,03/04/2021,EPCG0251,Active
+C252,Nova Automotive Components,Automotive,Haryana,17/09/2023,EPCG0252,Active
+C253,Orchid Textile Manufacturing,Textiles,Tamil Nadu,24/02/2020,EPCG0253,Active
+C254,Pioneer Chemical Exports,Chemicals,Maharashtra,11/07/2022,EPCG0254,Active
+C255,Quantum Electronic Products,Electronics,Karnataka,27/12/2021,EPCG0255,Active
+C256,Royal Machinery Industries,Machinery,Gujarat,07/05/2019,EPCG0256,Expired
+C257,Summit Leather Exports,Leather,Tamil Nadu,18/08/2023,EPCG0257,Active
+C258,Trident Pharma Products,Pharmaceuticals,Telangana,13/01/2021,EPCG0258,Active
+C259,Unity Food Exports,Food Processing,Andhra Pradesh,22/06/2022,EPCG0259,Active
+C260,Vertex Paper Industries,Paper,West Bengal,05/03/2020,EPCG0260,Active
+C261,Westfield Ceramic Works,Ceramics,Gujarat,17/10/2023,EPCG0261,Active
+C262,Zenith Auto Components,Automotive,Maharashtra,01/04/2019,EPCG0262,Expired
+C263,Apex Engineering Products,Engineering,Karnataka,14/07/2022,EPCG0263,Active
+C264,Alpha Garment Industries,Textiles,Tamil Nadu,22/11/2020,EPCG0264,Active
+C265,Bright Plastic Products,Plastics,Gujarat,09/02/2021,EPCG0265,Active
+C266,Crystal Medical Equipment,Medical Equipment,Maharashtra,16/08/2023,EPCG0266,Active
+C267,Diamond Renewable Energy,Renewable Energy,Rajasthan,10/12/2019,EPCG0267,Expired
+C268,Evergreen Agricultural Systems,Agricultural Equipment,Punjab,28/05/2022,EPCG0268,Active
+C269,Future Chemical Industries,Chemicals,Telangana,06/09/2020,EPCG0269,Active
+C270,Global Machinery Exports,Machinery,Tamil Nadu,15/01/2023,EPCG0270,Active
+C271,Horizon Electronic Products,Electronics,Karnataka,26/06/2021,EPCG0271,Active
+C272,Indus Pharma Industries,Pharmaceuticals,Maharashtra,12/02/2022,EPCG0272,Active
+C273,Jupiter Textile Industries,Textiles,Tamil Nadu,04/10/2020,EPCG0273,Active
+C274,Keystone Food Exports,Food Processing,Kerala,20/04/2023,EPCG0274,Active
+C275,Lotus Paper Industries,Paper,West Bengal,08/08/2019,EPCG0275,Expired
+C276,Meridian Ceramic Products,Ceramics,Gujarat,14/01/2022,EPCG0276,Active
+C277,Nova Medical Equipment,Medical Equipment,Telangana,29/09/2021,EPCG0277,Active
+C278,Orchid Automotive Products,Automotive,Haryana,12/03/2023,EPCG0278,Active
+C279,Pioneer Agro Industries,Agricultural Equipment,Punjab,31/07/2020,EPCG0279,Active
+C280,Quantum Solar Energy,Renewable Energy,Rajasthan,09/11/2022,EPCG0280,Active
+C281,Royal Chemical Exports,Chemicals,Gujarat,05/05/2021,EPCG0281,Active
+C282,Summit Electronics Pvt Ltd,Electronics,Karnataka,16/12/2019,EPCG0282,Expired
+C283,Trident Engineering Ltd,Engineering,Maharashtra,23/06/2022,EPCG0283,Active
+C284,Unity Garment Exports,Textiles,Tamil Nadu,03/02/2023,EPCG0284,Active
+C285,Vertex Plastic Industries,Plastics,Gujarat,14/09/2020,EPCG0285,Active
+C286,Westfield Pharmaceutical Ltd,Pharmaceuticals,Andhra Pradesh,27/04/2022,EPCG0286,Active
+C287,Zenith Food Products,Food Processing,Kerala,06/10/2021,EPCG0287,Active
+C288,Apex Paper Products,Paper,West Bengal,18/02/2023,EPCG0288,Active
+C289,Alpha Ceramic Industries,Ceramics,Gujarat,12/06/2019,EPCG0289,Expired
+C290,Bright Medical Equipment,Medical Equipment,Maharashtra,25/11/2022,EPCG0290,Active
+C291,Crystal Auto Industries,Automotive,Haryana,07/03/2021,EPCG0291,Active
+C292,Diamond Agricultural Systems,Agricultural Equipment,Punjab,16/07/2023,EPCG0292,Active
+C293,Evergreen Solar Technologies,Renewable Energy,Rajasthan,03/12/2020,EPCG0293,Active
+C294,Future Leather Industries,Leather,Tamil Nadu,20/05/2022,EPCG0294,Active
+C295,Global Engineering Ltd,Engineering,Karnataka,09/09/2019,EPCG0295,Expired
+C296,Horizon Textile Exports,Textiles,Maharashtra,21/01/2023,EPCG0296,Active
+C297,Indus Plastic Products,Plastics,Gujarat,11/08/2021,EPCG0297,Active
+C298,Jupiter Chemical Industries,Chemicals,Telangana,04/04/2022,EPCG0298,Active
+C299,Keystone Electronic Products,Electronics,Karnataka,28/10/2023,EPCG0299,Active
+C300,Lotus Industrial Machinery,Machinery,Tamil Nadu,15/03/2020,EPCG0300,Active
+C301,Sunrise Textile Exports,Textiles,Tamil Nadu,14/03/2020,EPCG0301,Active
+C302,Vertex Industrial Systems,Machinery,Maharashtra,22/07/2019,EPCG0302,Active
+C303,Greenfield Chemical Works,Chemicals,Gujarat,09/11/2021,EPCG0303,Active
+C304,Prime Engineering Solutions,Engineering,Karnataka,18/02/2018,EPCG0304,Active
+C305,Bluewave Electronics,Electronics,Telangana,25/06/2022,EPCG0305,Active
+C306,Medistar Pharmaceutical Exports,Pharmaceuticals,Kerala,12/09/2020,EPCG0306,Active
+C307,Harvest Food Industries,Food Processing,Andhra Pradesh,03/04/2019,EPCG0307,Active
+C308,Autoline Components India,Automotive,Haryana,16/12/2021,EPCG0308,Active
+C309,Polycraft Manufacturing,Plastics,Maharashtra,27/08/2018,EPCG0309,Active
+C310,Leatherland Export House,Leather,West Bengal,11/01/2023,EPCG0310,Active
+C311,Evergreen Paper Products,Paper,Tamil Nadu,05/05/2020,EPCG0311,Active
+C312,Medtech Equipment Solutions,Medical Equipment,Karnataka,19/10/2022,EPCG0312,Active
+C313,Solarcrest Energy Systems,Renewable Energy,Rajasthan,08/06/2019,EPCG0313,Active
+C314,Claystone Ceramic Industries,Ceramics,Gujarat,21/03/2021,EPCG0314,Active
+C315,Agrovision Machinery,Agricultural Equipment,Punjab,17/07/2020,EPCG0315,Active
+C316,Cottonfield Exports,Textiles,Telangana,29/09/2018,EPCG0316,Active
+C317,Axis Machine Tools,Machinery,Tamil Nadu,13/02/2022,EPCG0317,Active
+C318,Nova Chemical Industries,Chemicals,Madhya Pradesh,06/12/2019,EPCG0318,Active
+C319,Bridgeway Engineering,Engineering,Maharashtra,24/04/2023,EPCG0319,Active
+C320,Quantum Electronic Devices,Electronics,Delhi,15/08/2020,EPCG0320,Active
+C321,Wellcare Pharma Exports,Pharmaceuticals,Gujarat,02/01/2021,EPCG0321,Active
+C322,Freshbasket Foods,Food Processing,Kerala,20/05/2018,EPCG0322,Active
+C323,Motorlink Auto Parts,Automotive,Tamil Nadu,07/10/2022,EPCG0323,Active
+C324,Plastone Polymer Industries,Plastics,Uttar Pradesh,14/06/2019,EPCG0324,Active
+C325,Heritage Leather Exports,Leather,Rajasthan,23/11/2021,EPCG0325,Active
+C326,National Paper Mills,Paper,Maharashtra,10/04/2020,EPCG0326,Active
+C327,Lifegear Medical Systems,Medical Equipment,Telangana,28/02/2023,EPCG0327,Active
+C328,Sungrid Renewable Solutions,Renewable Energy,Gujarat,16/07/2018,EPCG0328,Active
+C329,Regal Ceramic Works,Ceramics,Tamil Nadu,04/12/2020,EPCG0329,Active
+C330,Farmtech Equipment Exports,Agricultural Equipment,Haryana,19/09/2022,EPCG0330,Active
+C331,Starlight Fabric Mills,Textiles,Maharashtra,26/01/2019,EPCG0331,Active
+C332,Precision Machine Industries,Machinery,Karnataka,08/08/2021,EPCG0332,Active
+C333,Trident Specialty Chemicals,Chemicals,Gujarat,12/03/2020,EPCG0333,Active
+C334,Northstar Engineering Works,Engineering,Punjab,30/06/2018,EPCG0334,Active
+C335,Orion Digital Electronics,Electronics,Tamil Nadu,17/11/2022,EPCG0335,Active
+C336,Healthbridge Pharmaceuticals,Pharmaceuticals,Maharashtra,05/02/2021,EPCG0336,Active
+C337,Golden Harvest Foods,Food Processing,West Bengal,22/09/2019,EPCG0337,Active
+C338,Roadmaster Automotive Components,Automotive,Haryana,11/05/2023,EPCG0338,Active
+C339,Ecoplast Industries,Plastics,Kerala,03/08/2020,EPCG0339,Active
+C340,Classic Hide Exports,Leather,Tamil Nadu,18/12/2018,EPCG0340,Active
+C341,Pioneer Paper Industries,Paper,Odisha,27/04/2022,EPCG0341,Active
+C342,Advanced Medical Instruments,Medical Equipment,Delhi,09/10/2021,EPCG0342,Active
+C343,Helios Green Energy,Renewable Energy,Karnataka,15/01/2020,EPCG0343,Active
+C344,Heritage Ceramic Products,Ceramics,Rajasthan,24/07/2019,EPCG0344,Active
+C345,Agriwave Technologies,Agricultural Equipment,Andhra Pradesh,06/06/2023,EPCG0345,Active
+C346,Marigold Textile Industries,Textiles,Gujarat,13/09/2020,EPCG0346,Active
+C347,Atlas Industrial Machinery,Machinery,Tamil Nadu,20/02/2019,EPCG0347,Active
+C348,Chemcore Export Industries,Chemicals,Maharashtra,02/05/2022,EPCG0348,Active
+C349,Keystone Engineering Exports,Engineering,Telangana,16/11/2018,EPCG0349,Active
+C350,Neptune Electronics,Electronics,Kerala,28/03/2021,EPCG0350,Active
+C351,Wellness Pharma Industries,Pharmaceuticals,Andhra Pradesh,07/07/2020,EPCG0351,Active
+C352,Riverbend Food Products,Food Processing,Tamil Nadu,19/01/2023,EPCG0352,Active
+C353,Autocraft Mobility Systems,Automotive,Madhya Pradesh,25/10/2019,EPCG0353,Active
+C354,Polymerix Exports,Plastics,Gujarat,12/04/2021,EPCG0354,Active
+C355,Leatherpoint Industries,Leather,Uttar Pradesh,08/12/2022,EPCG0355,Active
+C356,Metro Paper Products,Paper,West Bengal,21/06/2018,EPCG0356,Active
+C357,Medline Instruments India,Medical Equipment,Maharashtra,14/02/2020,EPCG0357,Active
+C358,Everlight Solar Technologies,Renewable Energy,Tamil Nadu,30/09/2021,EPCG0358,Active
+C359,Stonebridge Ceramics,Ceramics,Gujarat,05/03/2019,EPCG0359,Active
+C360,Agromax Machinery Exports,Agricultural Equipment,Karnataka,17/08/2022,EPCG0360,Active
+C361,Bluebell Textile Corporation,Textiles,West Bengal,23/05/2020,EPCG0361,Active
+C362,Macro Machine Works,Machinery,Punjab,10/01/2021,EPCG0362,Active
+C363,Omni Chemical Solutions,Chemicals,Tamil Nadu,26/07/2018,EPCG0363,Active
+C364,Delta Engineering Corporation,Engineering,Gujarat,04/11/2022,EPCG0364,Active
+C365,Techsphere Electronics,Electronics,Karnataka,15/04/2019,EPCG0365,Active
+C366,Carefirst Pharma Exports,Pharmaceuticals,Telangana,29/12/2020,EPCG0366,Active
+C367,Naturefresh Agro Foods,Food Processing,Madhya Pradesh,06/08/2021,EPCG0367,Active
+C368,Velocity Auto Components,Automotive,Maharashtra,18/03/2023,EPCG0368,Active
+C369,Flexipack Plastics,Plastics,Delhi,22/10/2019,EPCG0369,Active
+C370,Royal Leather Creations,Leather,Rajasthan,09/06/2020,EPCG0370,Active
+C371,Westland Paper Exports,Paper,Odisha,13/02/2022,EPCG0371,Active
+C372,Mediscope Healthcare Equipment,Medical Equipment,Kerala,27/09/2018,EPCG0372,Active
+C373,Greenspark Power Systems,Renewable Energy,Gujarat,16/05/2023,EPCG0373,Active
+C374,Crystal Ceramic Exports,Ceramics,Tamil Nadu,01/12/2020,EPCG0374,Active
+C375,Agroline Implements,Agricultural Equipment,Punjab,24/04/2019,EPCG0375,Active
+C376,Silverline Textile Exports,Textiles,Tamil Nadu,11/07/2021,EPCG0376,Active
+C377,Primecut Machinery,Machinery,Maharashtra,03/02/2020,EPCG0377,Active
+C378,Aristo Chemical Products,Chemicals,Gujarat,20/09/2022,EPCG0378,Active
+C379,Meridian Engineering Works,Engineering,Kerala,07/01/2019,EPCG0379,Active
+C380,Photon Electronics India,Electronics,Telangana,14/06/2021,EPCG0380,Active
+C381,Biocare Pharmaceutical Exports,Pharmaceuticals,Maharashtra,28/11/2018,EPCG0381,Active
+C382,Continental Food Processing,Food Processing,Andhra Pradesh,05/05/2022,EPCG0382,Active
+C383,Drivewell Automotive,Automotive,Haryana,17/10/2020,EPCG0383,Active
+C384,Plastimax Industries,Plastics,Tamil Nadu,22/03/2023,EPCG0384,Active
+C385,Orient Leather Products,Leather,West Bengal,09/08/2019,EPCG0385,Active
+C386,Classic Board and Paper,Paper,Madhya Pradesh,12/12/2021,EPCG0386,Active
+C387,Medpro Diagnostic Systems,Medical Equipment,Karnataka,26/04/2020,EPCG0387,Active
+C388,Sunpeak Renewable Energy,Renewable Energy,Rajasthan,08/02/2022,EPCG0388,Active
+C389,Artisan Ceramic Industries,Ceramics,Gujarat,19/07/2018,EPCG0389,Active
+C390,Farmgear Export Solutions,Agricultural Equipment,Tamil Nadu,02/10/2023,EPCG0390,Active
+C391,Rainbow Textile Mills,Textiles,Maharashtra,15/03/2021,EPCG0391,Active
+C392,Universal Machine Components,Machinery,Karnataka,23/08/2019,EPCG0392,Active
+C393,Indus Chemical Exports,Chemicals,Telangana,06/01/2022,EPCG0393,Active
+C394,Highpoint Engineering Systems,Engineering,Gujarat,18/05/2020,EPCG0394,Active
+C395,Corelink Electronic Systems,Electronics,Tamil Nadu,30/11/2018,EPCG0395,Active
+C396,Pharmalink Laboratories,Pharmaceuticals,Kerala,11/04/2023,EPCG0396,Active
+C397,Goodgrain Food Industries,Food Processing,Punjab,25/09/2019,EPCG0397,Active
+C398,Autoworks Export Corporation,Automotive,Maharashtra,04/06/2021,EPCG0398,Expired
+C399,Polyworld Manufacturing,Plastics,Uttar Pradesh,16/01/2020,EPCG0399,Expired
+C400,Leathercrest Exports,Leather,Tamil Nadu,27/07/2018,EPCG0400,Closed
+C401,Grandview Textile Exports,Textiles,Tamil Nadu,12/02/2020,EPCG0401,Active
+C402,Steelcraft Machinery,Machinery,Maharashtra,24/06/2019,EPCG0402,Active
+C403,Chemvista Industries,Chemicals,Gujarat,08/10/2021,EPCG0403,Active
+C404,Orion Engineering Works,Engineering,Karnataka,17/03/2018,EPCG0404,Active
+C405,Nextwave Electronics,Electronics,Telangana,29/07/2022,EPCG0405,Active
+C406,Medigen Pharmaceutical Exports,Pharmaceuticals,Kerala,14/09/2020,EPCG0406,Active
+C407,Agrodelight Food Products,Food Processing,Andhra Pradesh,05/05/2019,EPCG0407,Active
+C408,Autotech Mobility Components,Automotive,Haryana,18/12/2021,EPCG0408,Active
+C409,Polymerline Industries,Plastics,Maharashtra,26/08/2018,EPCG0409,Active
+C410,Leatherworld Export House,Leather,West Bengal,13/01/2023,EPCG0410,Active
+C411,Millennium Paper Products,Paper,Tamil Nadu,06/05/2020,EPCG0411,Active
+C412,Medicare Equipment Systems,Medical Equipment,Karnataka,20/10/2022,EPCG0412,Active
+C413,Solarwave Energy Solutions,Renewable Energy,Rajasthan,09/06/2019,EPCG0413,Active
+C414,Ceramix Industrial Products,Ceramics,Gujarat,22/03/2021,EPCG0414,Active
+C415,Agrostar Machinery,Agricultural Equipment,Punjab,18/07/2020,EPCG0415,Active
+C416,Whitefield Textile Mills,Textiles,Telangana,30/09/2018,EPCG0416,Active
+C417,Proline Machine Tools,Machinery,Tamil Nadu,14/02/2022,EPCG0417,Active
+C418,Chembridge Industries,Chemicals,Madhya Pradesh,07/12/2019,EPCG0418,Active
+C419,Vertex Engineering Exports,Engineering,Maharashtra,25/04/2023,EPCG0419,Active
+C420,Quantum Electronic Systems,Electronics,Delhi,16/08/2020,EPCG0420,Active
+C421,Wellmark Pharma Exports,Pharmaceuticals,Gujarat,03/01/2021,EPCG0421,Active
+C422,Freshland Food Industries,Food Processing,Kerala,21/05/2018,EPCG0422,Active
+C423,Motorcraft Auto Parts,Automotive,Tamil Nadu,08/10/2022,EPCG0423,Active
+C424,Plastwell Polymer Products,Plastics,Uttar Pradesh,15/06/2019,EPCG0424,Active
+C425,Heritage Hide Exports,Leather,Rajasthan,24/11/2021,EPCG0425,Active
+C426,National Board Mills,Paper,Maharashtra,11/04/2020,EPCG0426,Active
+C427,Lifecare Medical Instruments,Medical Equipment,Telangana,01/03/2023,EPCG0427,Active
+C428,Sunrise Green Energy,Renewable Energy,Gujarat,17/07/2018,EPCG0428,Active
+C429,Royal Ceramic Industries,Ceramics,Tamil Nadu,05/12/2020,EPCG0429,Active
+C430,Farmstar Equipment Exports,Agricultural Equipment,Haryana,20/09/2022,EPCG0430,Active
+C431,Starlane Fabric Exports,Textiles,Maharashtra,27/01/2019,EPCG0431,Active
+C432,Precision Machine Tools,Machinery,Karnataka,09/08/2021,EPCG0432,Active
+C433,Truchem Specialty Chemicals,Chemicals,Gujarat,13/03/2020,EPCG0433,Active
+C434,Northfield Engineering,Engineering,Punjab,01/07/2018,EPCG0434,Active
+C435,Orbis Electronic Devices,Electronics,Tamil Nadu,18/11/2022,EPCG0435,Active
+C436,Healthplus Pharmaceutical Industries,Pharmaceuticals,Maharashtra,06/02/2021,EPCG0436,Active
+C437,Greenbasket Foods,Food Processing,West Bengal,23/09/2019,EPCG0437,Active
+C438,Roadlink Automotive Systems,Automotive,Haryana,12/05/2023,EPCG0438,Active
+C439,Ecopolymer Manufacturing,Plastics,Kerala,04/08/2020,EPCG0439,Active
+C440,Classic Leather Exports,Leather,Tamil Nadu,19/12/2018,EPCG0440,Active
+C441,Pioneer Paper Products,Paper,Odisha,28/04/2022,EPCG0441,Active
+C442,Advanced Diagnostic Equipment,Medical Equipment,Delhi,10/10/2021,EPCG0442,Active
+C443,Helios Renewable Systems,Renewable Energy,Karnataka,16/01/2020,EPCG0443,Active
+C444,Heritage Clay Products,Ceramics,Rajasthan,25/07/2019,EPCG0444,Active
+C445,Agriwave Equipment Systems,Agricultural Equipment,Andhra Pradesh,07/06/2023,EPCG0445,Active
+C446,Marigold Fabric Exports,Textiles,Gujarat,14/09/2020,EPCG0446,Active
+C447,Atlas Machine Components,Machinery,Tamil Nadu,21/02/2019,EPCG0447,Active
+C448,Chemcore Specialty Products,Chemicals,Maharashtra,03/05/2022,EPCG0448,Active
+C449,Keystone Industrial Engineering,Engineering,Telangana,17/11/2018,EPCG0449,Active
+C450,Neptune Electronic Products,Electronics,Kerala,29/03/2021,EPCG0450,Active
+C451,Wellcare Pharma Solutions,Pharmaceuticals,Andhra Pradesh,08/07/2020,EPCG0451,Active
+C452,Riverstone Food Exports,Food Processing,Tamil Nadu,20/01/2023,EPCG0452,Active
+C453,Autocore Mobility Systems,Automotive,Madhya Pradesh,26/10/2019,EPCG0453,Active
+C454,Polyflex Export Industries,Plastics,Gujarat,13/04/2021,EPCG0454,Active
+C455,Leatherpoint Export Products,Leather,Uttar Pradesh,09/12/2022,EPCG0455,Active
+C456,Metroboard Paper Industries,Paper,West Bengal,22/06/2018,EPCG0456,Active
+C457,Medline Diagnostic Instruments,Medical Equipment,Maharashtra,15/02/2020,EPCG0457,Active
+C458,Evergreen Solar Technologies,Renewable Energy,Tamil Nadu,01/10/2021,EPCG0458,Active
+C459,Stonecrest Ceramic Works,Ceramics,Gujarat,06/03/2019,EPCG0459,Active
+C460,Agromax Farm Equipment,Agricultural Equipment,Karnataka,18/08/2022,EPCG0460,Active
+C461,Bluecrest Textile Corporation,Textiles,West Bengal,24/05/2020,EPCG0461,Active
+C462,Macroworks Industrial Machinery,Machinery,Punjab,11/01/2021,EPCG0462,Active
+C463,Omnichem Chemical Solutions,Chemicals,Tamil Nadu,27/07/2018,EPCG0463,Active
+C464,Delta Engineering Exports,Engineering,Gujarat,05/11/2022,EPCG0464,Active
+C465,Techlink Electronics India,Electronics,Karnataka,16/04/2019,EPCG0465,Active
+C466,Carewell Pharmaceutical Exports,Pharmaceuticals,Telangana,30/12/2020,EPCG0466,Active
+C467,Naturefresh Food Processing,Food Processing,Madhya Pradesh,07/08/2021,EPCG0467,Active
+C468,Velocity Auto Systems,Automotive,Maharashtra,19/03/2023,EPCG0468,Active
+C469,Flexipoly Industries,Plastics,Delhi,23/10/2019,EPCG0469,Active
+C470,Royalhide Leather Products,Leather,Rajasthan,10/06/2020,EPCG0470,Active
+C471,Westland Paper Exports,Paper,Odisha,14/02/2022,EPCG0471,Active
+C472,Mediscope Medical Systems,Medical Equipment,Kerala,28/09/2018,EPCG0472,Active
+C473,Greenspark Energy Systems,Renewable Energy,Gujarat,17/05/2023,EPCG0473,Active
+C474,Crystal Clay Ceramics,Ceramics,Tamil Nadu,02/12/2020,EPCG0474,Active
+C475,Agroline Farm Implements,Agricultural Equipment,Punjab,25/04/2019,EPCG0475,Active
+C476,Rainbow Cotton Exports,Textiles,Tamil Nadu,12/07/2021,EPCG0476,Active
+C477,Primecut Industrial Machinery,Machinery,Maharashtra,04/02/2020,EPCG0477,Active
+C478,Aristo Chemical Exports,Chemicals,Gujarat,21/09/2022,EPCG0478,Active
+C479,Meridian Engineering Systems,Engineering,Kerala,08/01/2019,EPCG0479,Active
+C480,Photon Electronic Devices,Electronics,Telangana,15/06/2021,EPCG0480,Active
+C481,Biocare Pharma Industries,Pharmaceuticals,Maharashtra,29/11/2018,EPCG0481,Active
+C482,Continental Food Exports,Food Processing,Andhra Pradesh,06/05/2022,EPCG0482,Active
+C483,Drivewell Auto Components,Automotive,Haryana,18/10/2020,EPCG0483,Active
+C484,Plastimax Polymer Exports,Plastics,Tamil Nadu,23/03/2023,EPCG0484,Active
+C485,Orient Leather Industries,Leather,West Bengal,10/08/2019,EPCG0485,Active
+C486,Classic Paper Corporation,Paper,Madhya Pradesh,13/12/2021,EPCG0486,Active
+C487,Medpro Healthcare Instruments,Medical Equipment,Karnataka,27/04/2020,EPCG0487,Active
+C488,Sunpeak Solar Systems,Renewable Energy,Rajasthan,09/02/2022,EPCG0488,Active
+C489,Artisan Ceramic Exports,Ceramics,Gujarat,20/07/2018,EPCG0489,Active
+C490,Farmgear Machinery Exports,Agricultural Equipment,Tamil Nadu,03/10/2023,EPCG0490,Active
+C491,Silverline Textile Industries,Textiles,Maharashtra,16/03/2021,EPCG0491,Active
+C492,Universal Machine Systems,Machinery,Karnataka,24/08/2019,EPCG0492,Active
+C493,Indus Chemical Products,Chemicals,Telangana,07/01/2022,EPCG0493,Active
+C494,Highpoint Engineering Exports,Engineering,Gujarat,19/05/2020,EPCG0494,Active
+C495,Corelink Electronic Products,Electronics,Tamil Nadu,01/12/2018,EPCG0495,Active
+C496,Pharmalink Pharma Exports,Pharmaceuticals,Kerala,12/04/2023,EPCG0496,Active
+C497,Goodgrain Food Exports,Food Processing,Punjab,26/09/2019,EPCG0497,Active
+C498,Autoworks Automotive Exports,Automotive,Maharashtra,05/06/2021,EPCG0498,Expired
+C499,Polyworld Polymer Industries,Plastics,Uttar Pradesh,17/01/2020,EPCG0499,Expired
+C500,Leathercrest Leather Exports,Leather,Tamil Nadu,28/07/2018,EPCG0500,Closed
