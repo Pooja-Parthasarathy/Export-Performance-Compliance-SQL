@@ -3,7 +3,7 @@
 ## 📌 Project Overview
 An end-to-end **SQL & Power BI** analytics project focused on **Export Performance** and **EPCG (Export Promotion Capital Goods) Compliance**. Using 3 raw CSV datasets, this project builds a relational SQL database, cleans and transforms operational records, creates analytical views for key export and Export Obligation (EO) metrics, and connects directly to a live Power BI dashboard.
 
-> 🔗 **Companion Power BI Repository:** View the 5 Excel-based Power BI dashboards in [Export-Performance-Compliance-PowerBI](https://github.com/Pooja-Parthasarathy/Export-Performance-Compliance-PowerBI).
+> 🔗 **Related Repository:** Explore the Power BI dashboards on this topic in [Export-Performance-Compliance-PowerBI](https://github.com/Pooja-Parthasarathy/Export-Performance-Compliance-PowerBI).
 
 ---
 
