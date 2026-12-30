@@ -15,17 +15,15 @@ An end-to-end **SQL & Power BI** analytics project focused on **Export Performan
 ├── Screenshots/      # Preview screenshots of the SQL-connected dashboard / query results
 └── README.md
 ```
-*(Update the folder names above if yours are named slightly differently, e.g., `CSV/`, `SQL/`, `PowerBI/`)*
-
 ---
 
 ## 📊 Source Datasets (3 CSV Files)
 
-| File Name | Description |
-| :--- | :--- |
-| `[file_1.csv]` | [e.g., Export shipment transactions, invoice values & destination countries] |
-| `[file_2.csv]` | [e.g., EPCG license details, duty saved & Export Obligation (EO) targets] |
-| `[file_3.csv]` | [e.g., Product, buyer, or logistics/compliance reference records] |
+| File Name | Records | Description & Key Columns |
+| :--- | :--- | :--- |
+| **`Company_Master.csv`** | 500 rows | Exporting company profiles (`Company_ID`, `Company_Name`, `Industry`, `State`, `Registration_Date`, `EPCG_License_No`, `License_Status` – Active/Expired/Closed) |
+| **`EO_Obligations.csv`** | 1,000 rows | EPCG license & obligation tracking (`EO_ID`, `Company_ID`, `EPCG_License_No`, `Import_Date`, `Duty_Saved`, `EO_Required`, `EO_Completed`, `EO_Pending`, `EO_Deadline`, `EO_Status` – Completed/Pending) |
+| **`Export_Transactions.csv`** | 1,500 rows | Export shipment records (`Transaction_ID`, `EO_ID`, `Company_ID`, `Export_Date`, `Shipping_Bill_No`, `Destination_Country`, `Product_Category`, `Export_Value_INR`, `Shipment_Status`) |
 
 ---
 
